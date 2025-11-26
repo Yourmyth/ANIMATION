@@ -1,0 +1,201 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.sky {
+    height: 43vh;
+    width: 100%;
+    background-image: url(./Document/imgi_1_skye.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.house {
+    width: 100%;
+    position: absolute;
+    bottom: 0%;
+    transform: translate(0px, 43px);
+}
+.bird1{
+    width: 10%;
+    height: 50%;
+    position: absolute;
+    top: 5%;
+    left: 80%;
+}
+.bird2{
+    width: 10%;
+    height: 50%;
+    position: absolute;
+    top: 10%;
+    left: 30%;
+}
+.male{
+    width: 10%;
+    height: 47%;
+    position: absolute;
+    top: 55%;
+    left: 92%;
+    animation: male 10s linear 0s infinite normal;
+}
+@keyframes male{
+    0%{transform: translate(0px, 0px);}
+    100%{transform: translate(-1800px, 0px);}
+}
+
+.female{
+    width: 10%;
+    height: 47%;
+    position: absolute;
+    top: 55%;
+    right: 92%;
+    animation: female 10s linear 0s infinite normal;
+}
+@keyframes female{
+    0%{transform: translate(0px, 0px);}
+    100%{transform: translate(1000px, 0px);}
+}
+.plane{
+    width: 25%;
+    height: 40%;
+    position: absolute;
+    top: 0%;
+    left: 92%;
+    animation: plane 2.5s linear 0s infinite normal;
+}
+@keyframes plane{
+    0%{transform: translate(100px, 0px);}
+    100%{transform: translate(-1800px, 0px);}
+}
+
+.chopper{
+    width: 300px;
+    height: 200px;
+    position: absolute;
+    top: 25%;
+    left: 92%;
+    animation: chopper 3s linear 1.5s infinite normal;
+}
+@keyframes chopper{
+    0%{transform: translate(100px, 0px);}
+    100%{transform: translate(-1800px, 0px);}
+}
+
+
+.road {
+    height: 56vh;
+    width: 100%;
+    display: block;
+    background-image: url(./Document/imgi_5_road.jpeg);
+    position:relative;
+    bottom: 0;
+}
+.road-sign{
+    display: flex;
+    position: absolute;
+    top: 30%;
+    justify-content: center;
+
+}
+.road-sign img{
+    width: 100%;
+    height: 50%;
+    gap: 50%;
+}
+.sign1 img {
+    width: 20%;
+    height: 80%;
+    
+}
+.sign2 img {
+    width: 40%;
+    height: 100%;
+}
+
+.bike{
+    width: 10%;
+    height: 43%;
+    position: absolute;
+    top: -5%;
+    left: 92%;
+    animation: bike 4.5s linear 0s infinite normal;
+}
+@keyframes bike{
+    0%{transform: translate(0px, 0px);}
+    100%{transform: translate(-1800px, 0px);}
+}
+.taxi{
+    width: 10%;
+    height: 43%;
+    position: absolute;
+    top: -5%;
+    left: 92%;
+    animation: taxi 5s linear 2s infinite normal;
+}
+@keyframes taxi{
+    0%{transform: translate(0px, 0px);}
+    100%{transform: translate(-1800px, 0px);}
+}
+.bus{
+    width: 10%;
+    height: 43%;
+    position: absolute;
+    top: 15%;
+    left: 92%;
+    animation: bus 2s linear 0s infinite normal;
+}
+@keyframes bus{
+    0%{transform: translate(0px, 0px);}
+    100%{transform: translate(-1800px, 0px);}
+}
+
+.bike2 img{
+    width: 10%;
+    height: 30%;
+    position: absolute;
+    top: 56%;
+    right: 92%;
+    animation: bike2 6s linear 0s infinite normal;
+}
+@keyframes bike2{
+    0%{transform: translate(100px, 0px);}
+    100%{transform: translate(1000px, 0px);}
+}
+.car img{
+    width: 10%;
+    height: 20%;
+    position: absolute;
+    top: 43%;
+    right: 92%;
+    animation: car 2s linear 0s infinite normal;
+}
+@keyframes car{
+    0%{transform: translate(100px, 0px);}
+    100%{transform: translate(1200px, 0px);}
+}
+.taxi2 img{
+    width: 10%;
+    height: 27%;
+    position: absolute;
+    top: 65%;
+    right: 92%;
+    animation: taxi2 1s linear 2s infinite normal;
+}
+@keyframes taxi2{
+    0%{transform: translate(100px, 0px);}
+    100%{transform: translate(1000px, 0px);}
+}
+.truck img{
+    width: 10%;
+    height: 27%;
+    position: absolute;
+    top: 65%;
+    right: 92%;
+    animation: truck 3s linear 2s infinite normal;
+}
+@keyframes truck{
+    0%{transform: translate(100px, 0px);}
+    100%{transform: translate(1000px, 0px);}
+}
+
